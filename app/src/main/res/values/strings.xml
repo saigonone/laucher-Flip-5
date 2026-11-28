@@ -1,0 +1,29 @@
+<resources>
+    <string name="app_name">FlipCover</string>
+    <string name="slot_phone">Điện thoại</string>
+    <string name="slot_messages">Tin nhắn</string>
+    <string name="slot_zalo">Zalo</string>
+    <string name="slot_chrome">Chrome</string>
+    <string name="swipe_hint">Vuốt để mở ứng dụng</string>
+    <string name="drawer_title">Ứng dụng</string>
+    <string name="search_apps_hint">Tìm ứng dụng…</string>
+    <string name="empty_search_result">Không tìm thấy ứng dụng phù hợp</string>
+    <string name="empty_apps_list">Chưa tải được danh sách ứng dụng</string>
+    <string name="settings_title">Cài đặt Cover</string>
+    <string name="default_home_active">Đã đặt làm Launcher mặc định</string>
+    <string name="default_home_inactive">Chưa đặt làm Launcher mặc định</string>
+    <string name="action_set_default_home">Đặt làm Launcher mặc định</string>
+    <string name="setting_24h_clock">Đồng hồ 24 giờ</string>
+    <string name="setting_show_seconds">Hiển thị giây</string>
+    <string name="setting_cover_preview">Mô phỏng khung Z Flip 5 (720×748)</string>
+    <string name="customize_slot_title">Chọn ứng dụng thay thế</string>
+    <string name="action_reset_default">Khôi phục mặc định</string>
+    <string name="app_not_installed_message">Chưa cài đặt %1$s trên thiết bị</string>
+    <string name="action_install">Cài đặt</string>
+    <string name="action_close">Đóng</string>
+    <string name="cd_back_home">Quay về màn hình chính</string>
+    <string name="cd_open_settings">Mở cài đặt launcher</string>
+    <string name="cd_open_drawer">Mở danh mục ứng dụng</string>
+    <string name="cd_clear_search">Xóa từ khóa tìm kiếm</string>
+    <string name="cd_battery_status">Pin %1$d phần trăm</string>
+</resources>

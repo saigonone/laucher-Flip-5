@@ -1,0 +1,6 @@
+{
+  "name": "FlipCover",
+  "description": "Launcher tối giản cho màn hình phụ Samsung Galaxy Z Flip 5 (720x748) với đồng hồ lớn, lưới ứng dụng thiết yếu và cử chỉ vuốt mở danh mục ứng dụng.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
